@@ -36,8 +36,4 @@ I built upon it, customized the design and personalized the content to reflect m
 ## 💻 Note
 
 This portfolio will continue to evolve as I grow.  
-Each new skill I learn will find its place here — so stay tuned
-
----
-
-**Made with love, curiosity and way too much caffeine by Farah Ain**
+Each new skill I learn will find its place here.
