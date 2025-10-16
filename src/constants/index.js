@@ -2,146 +2,98 @@
 
 const navLinks = [
     {
-        name: "Work",
-        link: "#work",
+        name: "About",
+        link: "#navAbout",
     },
     {
         name: "Experience",
         link: "#experience",
     },
     {
-        name: "Skills",
-        link: "#skills",
+        name: "Work",
+        link: "#work",
     },
     {
-        name: "Testimonials",
-        link: "#testimonials",
+        name: "Skills",
+        link: "#skills",
     },
 ];
 
 const words = [
-    { text: "Ideas", imgPath: "/images/ideas.svg" },
-    { text: "Concepts", imgPath: "/images/concepts.svg" },
-    { text: "Designs", imgPath: "/images/designs.svg" },
-    { text: "Code", imgPath: "/images/code.svg" },
-    { text: "Ideas", imgPath: "/images/ideas.svg" },
-    { text: "Concepts", imgPath: "/images/concepts.svg" },
-    { text: "Designs", imgPath: "/images/designs.svg" },
-    { text: "Code", imgPath: "/images/code.svg" },
-];
+    { text: "Ideas", imgPath: "./images/ideas.svg" },
+    { text: "Concepts", imgPath: "./images/concepts.svg" },
+    { text: "Designs", imgPath: "./images/designs.svg" },
+    { text: "Code", imgPath: "./images/code.svg" },
 
-const counterItems = [
-    { value: 15, suffix: "+", label: "Years of Experience" },
-    { value: 200, suffix: "+", label: "Satisfied Clients" },
-    { value: 108, suffix: "+", label: "Completed Projects" },
-    { value: 90, suffix: "%", label: "Client Retention Rate" },
-];
-
-const logoIconsList = [
-    {
-        imgPath: "/images/logos/company-logo-1.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-2.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-3.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-4.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-5.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-6.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-7.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-8.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-9.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-10.png",
-    },
-    {
-        imgPath: "/images/logos/company-logo-11.png",
-    },
+    { text: "Ideas", imgPath: "./images/ideas.svg" },
+    { text: "Concepts", imgPath: "./images/concepts.svg" },
+    { text: "Designs", imgPath: "./images/designs.svg" },
+    { text: "Code", imgPath: "./images/code.svg" },
 ];
 
 const abilities = [
     {
-        imgPath: "/images/seo.png",
-        title: "Quality Focus",
-        desc: "Delivering high-quality results while maintaining attention to every detail.",
+        imgPath: "./images/seo.png",
+        title: "Intentional Craft",
+        desc: "Every design, every detail — built with care and purpose. I believe good work doesn’t rush; it resonates.",
     },
     {
-        imgPath: "/images/chat.png",
+        imgPath: "./images/chat.png",
         title: "Reliable Communication",
-        desc: "Keeping you updated at every step to ensure transparency and clarity.",
+        desc: "You’ll always know what’s happening. I stay transparent, reachable and honest throughout every stage.",
     },
     {
-        imgPath: "/images/time.png",
+        imgPath: "./images/time.png",
         title: "On-Time Delivery",
-        desc: "Making sure projects are completed on schedule, with quality & attention to detail.",
+        desc: "I respect your time as much as I do the work itself. You can count on me to deliver — consistently, on schedule.",
     },
 ];
 
 const techStackImgs = [
     {
         name: "React Developer",
-        imgPath: "/images/logos/react.png",
+        imgPath: "./images/logos/react.png",
     },
     {
         name: "Python Developer",
-        imgPath: "/images/logos/python.svg",
+        imgPath: "./images/logos/python.svg",
     },
     {
         name: "Backend Developer",
-        imgPath: "/images/logos/node.png",
+        imgPath: "./images/logos/node.png",
     },
     {
         name: "Interactive Developer",
-        imgPath: "/images/logos/three.png",
+        imgPath: "./images/logos/three.png",
     },
     {
         name: "Project Manager",
-        imgPath: "/images/logos/git.svg",
+        imgPath: "./images/logos/git.svg",
     },
 ];
 
 const techStackIcons = [
     {
-        name: "React Developer",
-        modelPath: "/models/react_logo-transformed.glb",
+        name: "React.js",
+        modelPath: "./models/react_logo-transformed.glb",
         scale: 1,
         rotation: [0, 0, 0],
     },
     {
-        name: "Python Developer",
-        modelPath: "/models/python-transformed.glb",
-        scale: 0.8,
-        rotation: [0, 0, 0],
-    },
-    {
-        name: "Backend Developer",
-        modelPath: "/models/node-transformed.glb",
-        scale: 5,
-        rotation: [0, -Math.PI / 2, 0],
-    },
-    {
-        name: "Interactive Developer",
-        modelPath: "/models/three.js-transformed.glb",
+        name: "Three.js",
+        modelPath: "./models/three.js-transformed.glb",
         scale: 0.05,
         rotation: [0, 0, 0],
     },
     {
-        name: "Project Manager",
-        modelPath: "/models/git-svg-transformed.glb",
+        name: "Tailwind.css",
+        modelPath: "./models/tailwind.glb",
+        scale: 1.7,
+        rotation: [0, 0, 0],
+    },
+    {
+        name: "Vite",
+        modelPath: "./models/git-svg-transformed.glb",
         scale: 0.05,
         rotation: [0, -Math.PI / 4, 0],
     },
@@ -150,136 +102,76 @@ const techStackIcons = [
 const expCards = [
     {
         review:
-            "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-        imgPath: "/images/exp1.png",
-        logoPath: "/images/logo1.png",
-        title: "Frontend Developer",
-        date: "January 2023 - Present",
+            "Farah brought clarity to the WordPress workflow. She refined layouts, optimized performance and made the interface feel lighter and more intuitive. Her work wasn’t just about speed — it was about creating an experience that felt effortless and human.",
+        imgPath: "./images/RentlabExp.png",
+        logoPath: "./images/RentlabLogo.png",
+        title: "Software Developer",
+        sub: "Rentlab Sdn. Bhd.",
+        date: "May 2025 - October 2025",
         responsibilities: [
-            "Developed and maintained user-facing features for the Hostinger website.",
-            "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-            "Optimized web applications for maximum speed and scalability.",
+            "Developed and customized responsive front-end layouts using WordPress themes and plugins, improving site usability and visual consistency across devices.",
+            "Implemented styling and layout optimizations for better browser compatibility.",
+            "Designed and implemented wireframes and prototypes, aligning with branding and usability standards.",
         ],
     },
     {
         review:
-            "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-        imgPath: "/images/exp2.png",
-        logoPath: "/images/logo2.png",
-        title: "Full Stack Developer",
-        date: "June 2020 - December 2023",
+            "At Onyx, Farah moved between design, WordPress and project coordination with quiet precision. She shaped ideas into visuals, kept the team aligned and turned scattered concepts into something cohesive and intentional. Her balance of creativity and structure made collaboration feel natural.",
+        imgPath: "./images/OnyxExp.png",
+        logoPath: "./images/OnyxLogo.png",
+        title: "Software Engineer",
+        sub: "Onyx Innovation Sdn. Bhd.",
+        date: "October 2024 - May 2025",
         responsibilities: [
-            "Led the development of Docker's web applications, focusing on scalability.",
-            "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-            "Contributed to open-source projects that were used with the Docker ecosystem.",
+            "Web Development : Designed and developed responsive web interfaces using HTML, CSS, and JavaScript, ensuring cross-browser performance.",
+            "UI/UX Design : Created wireframes and implemented modern UX practices using Figma and CMS tools like WordPress and Wix Studio.",
+            "Project Management : Contributed to internal project tracking and documentation, ensuring alignment between technical execution and business goals.",
+            "Collaboration & System Design : Collaborated with cross-functional teams to improve site architecture and ensure performance across devices and browsers.",
         ],
     },
     {
         review:
-            "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-        imgPath: "/images/exp3.png",
-        logoPath: "/images/logo3.png",
-        title: "React Native Developer",
-        date: "March 2019 - May 2020",
+            "For her UniKL final year project, Farah built a management system from the ground up using simple tools and clean logic. Every feature reflected her focus on usability and flow — proving that thoughtful design and clarity matter more than complexity.",
+        imgPath: "./images/UniklExp.png",
+        logoPath: "./images/UniklLogo.png",
+        title: "Web Developer, Final Year Project",
+        sub: "Universiti Kuala Lumpur (MIIT)",
+        date: "Nov 2023 - September 2024",
         responsibilities: [
-            "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-            "Improved app performance and user experience through code optimization and testing.",
-            "Coordinated with the product team to implement features based on feedback.",
+            "Prototyping & Design : Created wireframes and interactive prototypes to visualize website structure and user flow.",
+            "Development & Maintenance : Designed and developed an interactive document management system using HTML, CSS, JavaScript, PHP and Firebase.",
+            "User Testing & Improvements : Conducted usability testing and refined UI components based on feedback to enhance user experience.",
         ],
-    },
-];
-
-const expLogos = [
-    {
-        name: "logo1",
-        imgPath: "/images/logo1.png",
-    },
-    {
-        name: "logo2",
-        imgPath: "/images/logo2.png",
-    },
-    {
-        name: "logo3",
-        imgPath: "/images/logo3.png",
-    },
-];
-
-const testimonials = [
-    {
-        name: "Esther Howard",
-        mentions: "@estherhoward",
-        review:
-            "I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-        imgPath: "/images/client1.png",
-    },
-    {
-        name: "Wade Warren",
-        mentions: "@wadewarren",
-        review:
-            "Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-        imgPath: "/images/client3.png",
-    },
-    {
-        name: "Guy Hawkins",
-        mentions: "@guyhawkins",
-        review:
-            "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-        imgPath: "/images/client2.png",
-    },
-    {
-        name: "Marvin McKinney",
-        mentions: "@marvinmckinney",
-        review:
-            "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
-        imgPath: "/images/client5.png",
-    },
-    {
-        name: "Floyd Miles",
-        mentions: "@floydmiles",
-        review:
-            "Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
-        imgPath: "/images/client4.png",
-    },
-    {
-        name: "Albert Flores",
-        mentions: "@albertflores",
-        review:
-            "Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-        imgPath: "/images/client6.png",
     },
 ];
 
 const socialImgs = [
-    {
+    /* {
         name: "insta",
         url: "https://www.instagram.com/",
-        imgPath: "/images/insta.png",
+        imgPath: "./images/insta.png",
     },
     {
         name: "fb",
         url: "https://www.facebook.com/",
-        imgPath: "/images/fb.png",
-    },
+        imgPath: "./images/fb.png",
+    }, */
     {
-        name: "x",
-        url: "https://www.x.com/",
-        imgPath: "/images/x.png",
+        name: "github",
+        url: "https://github.com/frhsofaris",
+        imgPath: "images/github.png",
     },
     {
         name: "linkedin",
-        url: "https://www.linkedin.com/",
-        imgPath: "/images/linkedin.png",
+        url: "https://www.linkedin.com/in/farah-ain-sofea-aris-fadzilah-7328b930a/",
+        imgPath: "images/linkedin.png",
     },
 ];
 
 export {
     words,
     abilities,
-    logoIconsList,
-    counterItems,
     expCards,
-    expLogos,
-    testimonials,
     socialImgs,
     techStackIcons,
     techStackImgs,

@@ -1,7 +1,6 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
-import AnimatedCounter from "../components/AnimatedCounter";
 import Button from "../components/Button";
 import { words } from "../constants";
 import HeroExperience from "../components/HeroModels/HeroExperience";
@@ -18,7 +17,7 @@ const Hero = () => {
     return (
         <section id="hero" className="relative overflow-hidden">
             <div className="absolute top-0 left-0 z-10">
-                <img src="/images/bg.png" alt="" />
+                <img src="images/bg.png" alt="" />
             </div>
 
             <div className="hero-layout">
@@ -27,7 +26,7 @@ const Hero = () => {
                     <div className="flex flex-col gap-7">
                         <div className="hero-text">
                             <h1>
-                                Shaping
+                                Turning
                                 <span className="slide">
                   <span className="wrapper">
                     {words.map((word, index) => (
@@ -46,19 +45,18 @@ const Hero = () => {
                   </span>
                 </span>
                             </h1>
-                            <h1>into Real Projects</h1>
-                            <h1>that Deliver Results</h1>
+                            <h1>Into Projects That</h1>
+                            <h1>Make an Impact.</h1>
                         </div>
 
                         <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-                            Hello, I’m Farah Ain, a developer based in Kuala Lumpur with a passion for
-                            code.
+                            Hello, I’m Farah Ain, a developer from Kuala Lumpur who builds with care.
                         </p>
 
                         <Button
-                            text="See My Work"
+                            text="Take a Look Around"
                             className="md:w-80 md:h-16 w-60 h-12"
-                            id="counter"
+                            id="herobutton"
                         />
                     </div>
                 </header>
@@ -70,8 +68,6 @@ const Hero = () => {
                     </div>
                 </figure>
             </div>
-
-            <AnimatedCounter />
         </section>
     );
 };

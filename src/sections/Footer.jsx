@@ -6,7 +6,7 @@ const Footer = () => {
         <footer className="footer">
             <div className="footer-container">
                 <div className="flex flex-col justify-center md:items-start items-center">
-                    <a href="/">Visit My LinkedIn</a>
+                    <p>Made with love and way too much caffeine by Farah Ain</p>
                 </div>
 
                 <div className="socials">

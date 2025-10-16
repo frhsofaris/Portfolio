@@ -4,7 +4,7 @@ const Button = ({ text, className, id }) => {
             onClick={(e) => {
                 e.preventDefault(); // Stop the link from jumping instantly
 
-                const target = document.getElementById("counter"); // Find the section with ID "counter"
+                const target = document.getElementById("about"); // Find the section with ID "about"
 
                 // Only scroll if we found the section and an ID is passed in
                 // that prevents the contact button from scrolling to the top
@@ -25,7 +25,7 @@ const Button = ({ text, className, id }) => {
                 <div className="bg-circle" />
                 <p className="text">{text}</p>
                 <div className="arrow-wrapper">
-                    <img src="/images/arrow-down.svg" alt="arrow" />
+                    <img src="images/arrow-down.svg" alt="arrow" />
                 </div>
             </div>
         </a>

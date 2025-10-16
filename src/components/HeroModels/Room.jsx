@@ -5,37 +5,85 @@ import { BlendFunction } from "postprocessing";
 import * as THREE from "three";
 
 export function Room(props) {
-    const { nodes, materials } = useGLTF("/models/optimized-room.glb");
+    const { nodes, materials } = useGLTF("./models/optimized-room.glb");
     const screensRef = useRef();
-    const matcapTexture = useTexture("/images/textures/mat1.png");
+    const matcapTexture = useTexture("./images/textures/mat1.png");
 
     const curtainMaterial = new THREE.MeshPhongMaterial({
-        color: "#d90429",
+        color: "white", // soft peachy beige
+        emissive: "#f9e0d9",
+        emissiveIntensity: 0.05,
     });
 
     const bodyMaterial = new THREE.MeshPhongMaterial({
         map: matcapTexture,
+        color: "#eae7dc", // warm ivory base
+        shininess: 10,
     });
 
     const tableMaterial = new THREE.MeshPhongMaterial({
-        color: "#582f0e",
+        color: "#f9f9f9", // clean white table
+        shininess: 25,
     });
 
     const radiatorMaterial = new THREE.MeshPhongMaterial({
-        color: "#fff",
+        color: "#f7f7f7",
+        emissive: "#fff3e0",
+        emissiveIntensity: 0.1,
     });
 
     const compMaterial = new THREE.MeshStandardMaterial({
-        color: "#fff",
+        color: "#1a1a1a", // matte black
+        metalness: 0.3,
+        roughness: 0.6,
     });
 
+
     const pillowMaterial = new THREE.MeshPhongMaterial({
-        color: "#8338ec",
+        color: "#cdb4db", // soft lilac
+        emissive: "#f0e1f5",
+        emissiveIntensity: 0.05,
     });
 
     const chairMaterial = new THREE.MeshPhongMaterial({
-        color: "#000",
+        color: "#2b2b2b", // soft charcoal
+        shininess: 5,
     });
+
+    const monitorMaterial = new THREE.MeshStandardMaterial({
+        color: "#1a1a1a", // matte black frame
+        emissiveIntensity: 0.25,
+        metalness: 0.3,
+        roughness: 0.6,
+    });
+
+    const keyboardMaterial = new THREE.MeshStandardMaterial({
+        color: "#white", // soft grey-white keys
+        roughness: 0.4,
+        metalness: 0.1,
+        emissive: "#ffffff",
+        emissiveIntensity: 0.05,
+    });
+
+    const mouseMaterial = new THREE.MeshStandardMaterial({
+        color: "#white", // matte black mouse
+        roughness: 0.5,
+        metalness: 0.2,
+    });
+
+    const mousepadMaterial = new THREE.MeshStandardMaterial({
+        color: "#1a1a1a", // deep black / charcoal pad
+        roughness: 0.7,
+        metalness: 0.05,
+    });
+
+    const tabletMaterial = new THREE.MeshStandardMaterial({
+        color: "#1c1c1c", // deep neutral black
+        metalness: 0.5,
+        roughness: 0.3,
+        emissive: "#000000",
+    });
+
 
     return (
         <group {...props} dispose={null}>
@@ -65,10 +113,12 @@ export function Room(props) {
 
             <mesh geometry={nodes.handls_blinn1_0.geometry} material={materials.blinn1} />
 
-            <mesh
-                geometry={nodes.keyboard_blinn1_0.geometry}
-                material={materials.blinn1}
-            />
+            <mesh geometry={nodes.keyboard_blinn1_0.geometry} material={keyboardMaterial} />
+
+            <mesh geometry={nodes.miuse_blinn1_0.geometry} material={mouseMaterial} />
+
+            <mesh geometry={nodes.kovrik_blinn1_0.geometry} material={mousepadMaterial} />
+
             <mesh
                 geometry={nodes.kovrik_blinn1_0.geometry}
                 material={materials.blinn1}
@@ -82,16 +132,12 @@ export function Room(props) {
                 material={materials.blinn1}
             />
             <mesh
-                geometry={nodes.miuse_blinn1_0.geometry}
-                material={materials.blinn1}
-            />
-            <mesh
                 geometry={nodes.monitor2_blinn1_0.geometry}
-                material={materials.blinn1}
+                material={monitorMaterial}
             />
             <mesh
                 geometry={nodes.monitor3_blinn1_0.geometry}
-                material={materials.blinn1}
+                material={monitorMaterial}
             />
             <mesh
                 geometry={nodes.pCylinder5_blinn1_0.geometry}
@@ -130,10 +176,9 @@ export function Room(props) {
                 material={materials.blinn1}
             />
             <mesh geometry={nodes.table_blinn1_0.geometry} material={tableMaterial} />
-            <mesh
-                geometry={nodes.tablet_blinn1_0.geometry}
-                material={materials.blinn1}
-            />
+
+            <mesh geometry={nodes.tablet_blinn1_0.geometry} material={tabletMaterial} />
+
             <mesh
                 geometry={nodes.triangle_blinn1_0.geometry}
                 material={materials.blinn1}
@@ -166,4 +211,4 @@ export function Room(props) {
     );
 }
 
-useGLTF.preload("/models/optimized-room.glb");
+useGLTF.preload("./models/optimized-room.glb");
